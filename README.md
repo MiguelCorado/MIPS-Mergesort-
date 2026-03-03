@@ -1,1 +1,1 @@
-# MIPS-Mergesort-
+# Mergesort Implementation in MIPS Assembly
